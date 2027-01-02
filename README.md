@@ -54,6 +54,10 @@ looks at the accounts that need attention, and proposes next actions that cite
 the notes behind them. Each proposal appears in the app under **Review** as it
 happens, and nothing changes until you approve it.
 
+![A call note goes into the inbox. The agent proposes nine changes and applies none. Each one shows what stopped being true, what is true now and the note behind it. One weak guess is rejected and the rest are approved.](https://raw.githubusercontent.com/Zentrik-AI/zentrik-open-crm/main/assets/demo/review.gif)
+
+*A real Claude Code run on the demo workspace. The company and the people are made up.*
+
 Three more worth asking on day one:
 
 - *"Process the inbox"* after you drop a transcript or email into `inbox/`.
